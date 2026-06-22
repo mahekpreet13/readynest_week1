@@ -1,0 +1,9 @@
+KEY BUSINESS INSIGHTS — ReadyNest Corp
+============================================================
+1. TOTAL REVENUE: ₹693.99M generated across 2024.
+2. TOP CATEGORY: 'Electronics' leads with 68.2% of total revenue.
+3. STAR PRODUCT: 'Laptop Pro' is the single highest-revenue product.
+4. BEST REGION: 'Central' region contributes the most to overall sales.
+5. PEAK MONTH: 'May' recorded the highest monthly revenue — ideal for promotions.
+6. CUSTOMER SATISFACTION: Average rating 3.74/5.0 — strong brand loyalty.
+7. DISCOUNT EFFECT: Correlation between discount % and revenue = -0.02 (negative — discounts reduce per-order revenue).
